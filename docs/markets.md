@@ -37,5 +37,6 @@ organisation can read the schema, so agents query it as you, under your grants:
 
 ```python
 import loamz.data as ld
+
 ld.sql("SELECT date, close FROM main.markets.daily_bars WHERE symbol = 'SPY' ORDER BY date")
 ```
