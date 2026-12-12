@@ -1,6 +1,6 @@
 # loamz-solutions
 
-Solutions built on [Loamz](https://github.com/loamz/loamz-server), and the small kit they share. Each one is useful on its
+Solutions built on Loamz ([loamz-data](https://github.com/loamz/loamz-data) and [loamz-agents](https://github.com/loamz/loamz-agents)), and the small kit they share. Each one is useful on its
 own, from a terminal, and each is also offered to agents on a Loamz deployment as tools, with a person approving anything that
 changes something.
 
