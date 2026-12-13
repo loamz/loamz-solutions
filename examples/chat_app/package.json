@@ -1,0 +1,12 @@
+{
+  "name": "loamz-chat-app-check",
+  "private": true,
+  "type": "module",
+  "description": "A headless check of the example server with the official AG-UI client.",
+  "scripts": {
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "@ag-ui/client": "1.0.5"
+  }
+}
